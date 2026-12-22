@@ -1,0 +1,11 @@
+scripts/make-fat-cache-image.py
+  ai_agent 2
+scripts/bench-fat-cache.sh
+  ai_agent 160-202
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "cfd609b918617e18b4810c903c593c673b96953b",
+  "prompts": {}
+}
